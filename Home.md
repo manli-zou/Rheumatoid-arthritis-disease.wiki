@@ -1,4 +1,4 @@
-Welcome to the Metagenomic Reads Processing wiki!
+## Welcome to the Metagenomic Reads Processing wiki!
 
 Overcome hurdles in sharing microbiome data
 
@@ -14,9 +14,7 @@ Given the size, complexity and diverse formats that come with generating massive
 No mechanism to ensure that data release is coordinate with a research paper.
 
 comprehensive and accurate.
-community-led standards exist for ensuring data are accompanied by through and useful metadata, for 
-
-Institutional review board approval : metadata with patient information
+Community-led standards exist for ensuring data are accompanied by through and useful metadata, for Institutional review board approval : metadata with patient information
 
 community-led standards exist for ensuring data are accompanied by thorough use 
 a long way off from universal adoption.
