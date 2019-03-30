@@ -1,6 +1,7 @@
 **Welcome to the Metagenomic Reads Processing wiki!**
 
 We are trying yo overcome hurdles in sharing microbiome data
+**[Recent good work in this field](https://www.nature.com/articles/nmeth.4468) **
 
 Yet data accessibility, accuracy and thoroughness remain problematic and can be a substantial 
 obstacle for scientists looking to explore exciting datasets
@@ -18,4 +19,4 @@ Community-led standards exist for ensuring data are accompanied by thorough use
 a long way off from universal adoption.
 
 There could be more, if gradually, more profiles are being uploaded.
-**[Recent good work in this field](https://www.nature.com/articles/nmeth.4468) **
+
