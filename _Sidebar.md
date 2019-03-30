@@ -1,4 +1,4 @@
-* [Overview](https://github.com/manli-zou/Rheumatoid-arthritis-disease/new/master/wiki/Overview.md)
+* [Overview](https://github.com/manli-zou/Rheumatoid-arthritis-disease/new/master/wiki/overview.md)
 
 * [Prerequisites](https://github.com/manli-zou/Rheumatoid-arthritis-disease/blob/master/wiki/prerequisite.md)
 
