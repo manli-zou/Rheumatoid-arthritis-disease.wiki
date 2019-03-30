@@ -1,4 +1,4 @@
-## Welcome to the Metagenomic Reads Processing wiki!
+**Welcome to the Metagenomic Reads Processing wiki!**
 
 Overcome hurdles in sharing microbiome data
 
