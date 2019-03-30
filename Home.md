@@ -13,7 +13,6 @@ https://www.nature.com/sdata/policies/repositories
 Given the size, complexity and diverse formats that come with generating massive data, sharing these records is an onerous task and one that has several ongoing issues. 
 No mechanism to ensure that data release is coordinate with a research paper.
 
-comprehensive and accurate.
 Community-led standards exist for ensuring data are accompanied by through and useful metadata, for Institutional review board approval : metadata with patient information
 Community-led standards exist for ensuring data are accompanied by thorough use 
 a long way off from universal adoption.
