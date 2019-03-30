@@ -1,6 +1,6 @@
 **Welcome to the Metagenomic Reads Processing wiki!**
 
-Overcome hurdles in sharing microbiome data
+We are trying yo overcome hurdles in sharing microbiome data
 
 Yet data accessibility, accuracy and thoroughness remain problematic and can be a substantial 
 obstacle for scientists looking to explore exciting datasets
@@ -15,7 +15,7 @@ No mechanism to ensure that data release is coordinate with a research paper.
 
 comprehensive and accurate.
 Community-led standards exist for ensuring data are accompanied by through and useful metadata, for Institutional review board approval : metadata with patient information
-
-community-led standards exist for ensuring data are accompanied by thorough use 
+Community-led standards exist for ensuring data are accompanied by thorough use 
 a long way off from universal adoption.
+
 there could be more, if gradually, more profiles are being uploaded.
